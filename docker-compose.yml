@@ -1,0 +1,7 @@
+services:
+  chat-app:
+    build: .
+    ports:
+      - "9090:9090"
+    restart: always
+    container_name: java-chat-app
